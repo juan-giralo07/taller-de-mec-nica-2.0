@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Pro Motors — Mecánica Profesional</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- =============================================
+         NAVEGACIÓN PRINCIPAL
+    ============================================= -->
+    <header id="header-principal">
+        <div class="header-inner">
+            <div class="logo">
+                Taller <span>Pro</span> Motors
+            </div>
+            <nav>
+                <a href="#" onclick="navegarA('seccion-inicio'); return false;"
+                   class="nav-link activo" id="nav-inicio">
+                   Inicio
+                </a>
+                <a href="#" onclick="navegarA('seccion-registro'); return false;"
+                   class="nav-link" id="nav-registro">
+                   Registrar
+                </a>
+                <a href="#" onclick="navegarA('seccion-panel'); return false;"
+                   class="nav-link" id="nav-panel">
+                   Panel
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =============================================
+         SECCIÓN: INICIO
+    ============================================= -->
+    <section id="seccion-inicio" class="seccion">
+
+        <!-- Hero -->
+        <div class="hero">
+            <h1>Tu vehículo en<br>manos <span>expertas</span></h1>
+            <p>Servicio profesional de mecánica para carros y motos en Bogotá.</p>
+            <div class="hero-botones">
+                <button class="btn-principal"
+                    onclick="navegarA('seccion-registro')">
+                    Registrar vehículo
+                </button>
+                <button class="btn-secundario"
+                    onclick="navegarA('seccion-panel')">
+                    Ver registros
+                </button>
+            </div>
+        </div>
+
+        <!-- Servicios -->
+        <div class="seccion-bloque">
+            <h2 class="titulo-seccion">Nuestros servicios</h2>
+            <div class="contenedor-tarjetas">
+                <div class="tarjeta">
+                    <div class="tarjeta-icono">🔧</div>
+                    <h3>Motor</h3>
+                    <p>Diagnóstico y reparación de motor</p>
+                </div>
+                <div class="tarjeta">
+                    <div class="tarjeta-icono">🛢️</div>
+                    <h3>Aceite y filtros</h3>
+                    <p>Cambio de aceite y mantenimiento</p>
+                </div>
+                <div class="tarjeta">
+                    <div class="tarjeta-icono">🛑</div>
+                    <h3>Frenos</h3>
+                    <p>Revisión y cambio de frenos</p>
+                </div>
+                <div class="tarjeta">
+                    <div class="tarjeta-icono">⚡</div>
+                    <h3>Eléctrico</h3>
+                    <p>Sistema eléctrico y batería</p>
+                </div>
+                <div class="tarjeta">
+                    <div class="tarjeta-icono">🔩</div>
+                    <h3>Suspensión</h3>
+                    <p>Amortiguadores y dirección</p>
+                </div>
+                <div class="tarjeta">
+                    <div class="tarjeta-icono">✅</div>
+                    <h3>Revisión general</h3>
+                    <p>Chequeo completo del vehículo</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info de contacto -->
+        <div class="contacto-barra">
+            <div class="contacto-item">📍 Bogotá, Colombia</div>
+            <div class="contacto-item">📞 300 123 4567</div>
+            <div class="contacto-item">🕐 Lun–Sáb: 8am – 6pm</div>
+        </div>
+
+    </section>
+
+    <!-- =============================================
+         SECCIÓN: REGISTRO
+    ============================================= -->
+    <section id="seccion-registro" class="seccion oculto">
+
+        <div class="form-contenedor">
+            <h2 class="titulo-rojo">Registrar servicio</h2>
+            <p class="form-subtitulo">Los campos con * son obligatorios</p>
+
+            <form id="formulario-registro">
+
+                <div class="form-fila">
+                    <div class="form-grupo">
+                        <label for="nombre">Nombre del cliente *</label>
+                        <input type="text" id="nombre"
+                               placeholder="Ej: Juan García">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono"
+                               placeholder="Ej: 300 123 4567">
+                    </div>
+                </div>
+
+                <div class="form-fila">
+                    <div class="form-grupo">
+                        <label for="tipo-vehiculo">Tipo de vehículo *</label>
+                        <select id="tipo-vehiculo">
+                            <option value="">— Seleccionar —</option>
+                            <option value="Carro">Carro</option>
+                            <option value="Moto">Moto</option>
+                            <option value="Camioneta">Camioneta</option>
+                            <option value="Furgón">Furgón</option>
+                        </select>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="placa">Placa *</label>
+                        <input type="text" id="placa"
+                               placeholder="Ej: ABC 123" maxlength="8">
+                    </div>
+                </div>
+
+                <div class="form-fila">
+                    <div class="form-grupo">
+                        <label for="marca">Marca</label>
+                        <input type="text" id="marca"
+                               placeholder="Ej: Chevrolet">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="modelo">Modelo / Año</label>
+                        <input type="text" id="modelo"
+                               placeholder="Ej: Spark 2020">
+                    </div>
+                </div>
+
+                <div class="form-grupo form-completo">
+                    <label for="servicio">Servicio requerido *</label>
+                    <select id="servicio">
+                        <option value="">— Seleccionar servicio —</option>
+                        <option value="Cambio de aceite y filtros">Cambio de aceite y filtros</option>
+                        <option value="Revisión de frenos">Revisión de frenos</option>
+                        <option value="Diagnóstico de motor">Diagnóstico de motor</option>
+                        <option value="Sistema eléctrico">Sistema eléctrico</option>
+                        <option value="Suspensión y dirección">Suspensión y dirección</option>
+                        <option value="Revisión general">Revisión general</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-grupo form-completo">
+                    <label for="descripcion">Descripción del problema</label>
+                    <textarea id="descripcion" rows="3"
+                        placeholder="Describe el problema..."></textarea>
+                </div>
+
+                <div class="form-fila">
+                    <div class="form-grupo">
+                        <label for="estado">Estado del servicio</label>
+                        <select id="estado">
+                            <option value="Pendiente">Pendiente</option>
+                            <option value="En proceso">En proceso</option>
+                            <option value="Listo">Listo</option>
+                        </select>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="valor">Valor estimado (COP)</label>
+                        <input type="number" id="valor"
+                               placeholder="Ej: 150000" min="0">
+                    </div>
+                </div>
+
+                <hr class="separador">
+
+                <button type="submit" class="btn-guardar">
+                    Guardar registro
+                </button>
+
+                <div id="mensaje-exito" class="mensaje-exito"></div>
+                <div id="mensaje-error"  class="mensaje-error"></div>
+
+            </form>
+        </div>
+
+    </section>
+
+    <!-- =============================================
+         SECCIÓN: PANEL
+    ============================================= -->
+    <section id="seccion-panel" class="seccion oculto">
+
+        <div class="panel-contenedor">
+
+            <h2 class="titulo-rojo">Panel de registros</h2>
+
+            <!-- Estadísticas -->
+            <div class="stats-fila" id="stats-fila"></div>
+
+            <!-- Filtros -->
+            <div class="filtros-barra">
+                <input type="text" id="filtro-buscar"
+                       placeholder="🔍 Buscar por nombre o placa..."
+                       oninput="renderizarTabla()">
+                <select id="filtro-estado" onchange="renderizarTabla()">
+                    <option value="">Todos los estados</option>
+                    <option value="Pendiente">Pendiente</option>
+                    <option value="En proceso">En proceso</option>
+                    <option value="Listo">Listo</option>
+                </select>
+                <select id="filtro-tipo" onchange="renderizarTabla()">
+                    <option value="">Todos los tipos</option>
+                    <option value="Carro">Carro</option>
+                    <option value="Moto">Moto</option>
+                    <option value="Camioneta">Camioneta</option>
+                    <option value="Furgón">Furgón</option>
+                </select>
+            </div>
+
+            <!-- Tabla -->
+            <div class="tabla-wrapper">
+                <table class="tabla-registros">
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Cliente</th>
+                            <th>Vehículo</th>
+                            <th>Placa</th>
+                            <th>Servicio</th>
+                            <th>Estado</th>
+                            <th>Valor</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-cuerpo"></tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <!-- Modal edición -->
+        <div class="modal-fondo" id="modal-fondo">
+            <div class="modal-caja">
+                <h3 class="modal-titulo">Editar registro</h3>
+                <input type="hidden" id="edit-id">
+                <div class="form-grupo">
+                    <label>Nombre</label>
+                    <input type="text" id="edit-nombre">
+                </div>
+                <div class="form-grupo">
+                    <label>Teléfono</label>
+                    <input type="tel" id="edit-telefono">
+                </div>
+                <div class="form-grupo">
+                    <label>Servicio</label>
+                    <input type="text" id="edit-servicio">
+                </div>
+                <div class="form-grupo">
+                    <label>Estado</label>
+                    <select id="edit-estado">
+                        <option>Pendiente</option>
+                        <option>En proceso</option>
+                        <option>Listo</option>
+                    </select>
+                </div>
+                <div class="form-grupo">
+                    <label>Valor (COP)</label>
+                    <input type="number" id="edit-valor">
+                </div>
+                <div class="modal-botones">
+                    <button class="btn-cancelar"
+                            onclick="cerrarModal()">Cancelar</button>
+                    <button class="btn-guardar"
+                            onclick="guardarEdicion()">Guardar cambios</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- =============================================
+         PIE DE PÁGINA
+    ============================================= -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">Taller <span>Pro</span> Motors</div>
+            <div class="footer-info">
+                <span>📍 Bogotá, Colombia</span>
+                <span>📞 300 123 4567</span>
+                <span>✉️ taller@promtors.co</span>
+            </div>
+            <div class="footer-copy">
+                © 2024 Taller Pro Motors — Todos los derechos reservados
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
